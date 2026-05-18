@@ -1,2 +1,3 @@
 # auto-next-puzzle
-Chess.com Auto Next Puzzle
+- im kinda annoyed bcs chess.com doesnt have a option like that to move to next puzzle
+- its TamperMonkey script
